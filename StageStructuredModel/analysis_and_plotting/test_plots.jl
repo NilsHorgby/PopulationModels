@@ -14,7 +14,7 @@ dir = "StageStructuredModel/test_results/raw_output/"
 file = readdir(dir)[1]
 means_and_confs =
     PlottingBackend.calculate_mean_and_confs(dir, file, "adults", "freq"; invert = false)
-
+pythonplot()
 p = PlottingBackend.plot_params(
     means_and_confs,
     "Allele Frequencies Across a Cline";
@@ -25,4 +25,11 @@ p = PlottingBackend.plot_params(
     label2 = "Winter",
     xlabel = "Spatial Location"
 )
+p = plot(p, size = (1000, 1000/sqrt(2)))
+savefig(p, "example_plot.png")
+println("")
+println("If no plot is shown, the plot can be viewed by opening \"example_plot.png\"")
+println("")
 display(p)
+sleep(100)
+
