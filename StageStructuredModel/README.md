@@ -154,4 +154,4 @@ To find out how many cores, threads, etc. you have, if you are on Linux (this mi
     
     bash> lscpu | grep -E '^Thread|^Core|^Socket|^CPU\('
 
-If you are not on Linux you will have to figure it out on your own. 
+If you are on Windows, read Microsoft's instructions: https://support.microsoft.com/en-us/windows/find-out-how-many-cores-a-processor-on-a-windows-device-has-3126ef99-0247-33b3-81fc-065e9fb0c35b
