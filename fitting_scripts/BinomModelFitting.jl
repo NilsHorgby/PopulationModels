@@ -105,6 +105,7 @@ function fit_single_staged_models()
     end
     return 
 end
+
 function fit_stage_structured_model()
     dir = joinpath("StageStructuredModel", "results", "cline_samplings")
     
